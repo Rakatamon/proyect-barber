@@ -130,7 +130,7 @@ export default function SettingsPage() {
                             value={settings.phone}
                             onChange={(e) => setSettings({ ...settings, phone: e.target.value })}
                             className="bg-background/50 h-11"
-                            placeholder="+1 234 567 890"
+                            placeholder="099 285 1160"
                         />
                     </div>
                     <div className="pt-4">

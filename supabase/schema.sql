@@ -72,7 +72,7 @@ create table business_settings (
   id uuid default gen_random_uuid() primary key,
   name text not null default 'Barbería Estética',
   email text default 'contacto@barberia.com',
-  phone text default '+1 234 567 890',
+  phone text default '099 285 1160',
   address text,
   logo_url text,
   schedule jsonb, -- General shop schedule
@@ -87,7 +87,7 @@ create policy "Admins can insert settings" on business_settings for insert with 
 
 -- Seed initial settings
 insert into business_settings (name, email, phone) 
-values ('Barbería Estética', 'contacto@barberia.com', '+1 234 567 890')
+values ('Barbería Estética', 'contacto@barberia.com', '099 285 1160')
 on conflict do nothing;
 
 -- Row Level Security (RLS)

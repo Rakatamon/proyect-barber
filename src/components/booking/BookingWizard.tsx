@@ -266,7 +266,7 @@ export default function BookingWizard() {
                                     </div>
                                     <div className="space-y-2">
                                         <Label htmlFor="phone" className="ml-1 text-muted-foreground">Teléfono</Label>
-                                        <Input id="phone" type="tel" placeholder="+1 234 567 890" value={formData.phone} className="h-11 bg-background/50" onChange={(e) => setFormData({ ...formData, phone: e.target.value })} />
+                                        <Input id="phone" type="tel" placeholder="099 285 1160" value={formData.phone} className="h-11 bg-background/50" onChange={(e) => setFormData({ ...formData, phone: e.target.value })} />
                                     </div>
                                 </div>
                             </div>
